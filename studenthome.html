@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Home Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>MakerSpaceHub+</h1>
+
+    <button class="logout-button" onclick="window.location.href='index.html'">
+        Logout
+    </button>
+
+    <h2>Welcome Student!</h2>
+
+    <form>
+
+        <label for="action">Action</label><br>
+        <select id="action" onchange="if(this.value=='maintenance'){window.location.href='maintenance.html';}">
+            <option value="reservation">Reserve Equipment</option>
+            <option value="maintenance">Maintenance Ticket</option>
+        </select>
+
+        <br><br>
+
+        <label for="equipment">Equipment</label><br>
+        <select id="equipment">
+            <option>Select Equipment</option>
+            <option>3D Printer</option>
+            <option>Laser Cutter</option>
+            <option>CNC Machine</option>
+        </select>
+
+        <br><br>
+
+        <label for="date">Reservation Date</label><br>
+        <input type="date" id="date">
+
+        <br><br>
+
+        <label for="time">Available Time</label><br>
+        <input type="time" id="time">
+
+        <br><br>
+
+        <button type="button" onclick="alert('Reservation Submitted!')">
+            Submit
+        </button>
+
+    </form>
+
+</body>
+
+</html>
