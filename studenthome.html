@@ -43,16 +43,54 @@
 
         <br><br>
 
-        <label for="time">Available Time</label><br>
-        <input type="time" id="time">
+       <label for="time">Available Time</label><br>
+<select id="time">
+    <option value="">Select Available Time</option>
+    <option value="08:00">8:00 AM</option>
+    <option value="09:00">9:00 AM</option>
+    <option value="10:00">10:00 AM</option>
+    <option value="11:00">11:00 AM</option>
+    <option value="12:00">12:00 PM</option>
+    <option value="13:00">1:00 PM</option>
+    <option value="14:00">2:00 PM</option>
+    <option value="15:00">3:00 PM</option>
+    <option value="16:00">4:00 PM</option>
+    <option value="17:00">5:00 PM</option>
+    <option value="18:00">6:00 PM</option>
+    <option value="19:00">7:00 PM</option>
+</select>
 
         <br><br>
 
-        <button type="button" onclick="alert('Reservation Submitted!')">
-            Submit
-        </button>
+        <button type="button" id="submitReservation">
+    Submit
+       </button>
+
+<p id="reservationMessage"></p>
 
     </form>
+    <h2>Saved Reservations</h2>
+
+<table id="reservationTable">
+    <thead>
+        <tr>
+            <th>Select</th>
+            <th>Equipment</th>
+            <th>Date</th>
+            <th>Time</th>
+        </tr>
+    </thead>
+    <tbody id="reservationTableBody">
+    </tbody>
+</table>
+
+<br>
+
+<button type="button" id="deleteSelected">
+    Delete Selected
+</button>
+
+<script src="script.js"></script>
 
 </body>
 

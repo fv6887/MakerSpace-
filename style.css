@@ -71,3 +71,28 @@ textarea {
     border: none;
     cursor: pointer;
 }
+/* Saved Reservations Table */
+#reservationTable {
+    width: 80%;
+    max-width: 800px;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+#reservationTable th,
+#reservationTable td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+#reservationTable th {
+    background-color: #6689a5;
+    color: white;
+}
+
+#deleteSelected {
+    display: block;
+    width: 200px;
+    margin: 20px auto;
+}
