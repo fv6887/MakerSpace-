@@ -72,7 +72,7 @@ textarea {
     cursor: pointer;
 }
 /* Saved Reservations Table */
-#reservationTable {
+#reservationTable, #maintenanceTable {
     width: 80%;
     max-width: 800px;
     margin: 20px auto;
@@ -80,18 +80,19 @@ textarea {
 }
 
 #reservationTable th,
-#reservationTable td {
+#reservationTable td, #maintenanceTable th,
+#maintenanceTable td {
     border: 1px solid #ccc;
     padding: 10px;
     text-align: center;
 }
 
-#reservationTable th {
+#reservationTable th, #maintenanceTable th {
     background-color: #6689a5;
     color: white;
 }
 
-#deleteSelected {
+#deleteSelected, #deleteMaintenance {
     display: block;
     width: 200px;
     margin: 20px auto;
